@@ -1,0 +1,321 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================
+   Zero-One 霓虹主题 (Default)
+   ========================================== */
+:root[data-theme="zero-one"] {
+  --bg-primary: #0A0E14;
+  --bg-secondary: #141B22;
+  --accent-primary: #00FFCC;
+  --accent-secondary: #FFD700;
+  --accent-danger: #FF3860;
+  --text-primary: #E0E0E0;
+  --text-secondary: #8899AA;
+  --border-color: #1E2D3A;
+  --glow-effect: 0 0 15px rgba(0, 255, 204, 0.5);
+  --card-bg: rgba(20, 27, 34, 0.85);
+  --button-gradient: linear-gradient(135deg, #00FFCC, #00B894);
+  --glass-bg: rgba(20, 27, 34, 0.6);
+}
+
+/* ==========================================
+   Saber 烈焰主题
+   ========================================== */
+:root[data-theme="saber"] {
+  --bg-primary: #1A0A00;
+  --bg-secondary: #2A1500;
+  --accent-primary: #FF4500;
+  --accent-secondary: #FFD700;
+  --accent-danger: #FF0000;
+  --text-primary: #FFE8D0;
+  --text-secondary: #B8937A;
+  --border-color: #3A2010;
+  --glow-effect: 0 0 15px rgba(255, 69, 0, 0.5);
+  --card-bg: rgba(42, 21, 0, 0.85);
+  --button-gradient: linear-gradient(135deg, #FF4500, #FF8C00);
+  --glass-bg: rgba(42, 21, 0, 0.6);
+}
+
+/* ==========================================
+   Decade 品红主题
+   ========================================== */
+:root[data-theme="decade"] {
+  --bg-primary: #100010;
+  --bg-secondary: #1A001A;
+  --accent-primary: #FF00FF;
+  --accent-secondary: #00FFFF;
+  --accent-danger: #FF0060;
+  --text-primary: #F0E0F0;
+  --text-secondary: #AA88AA;
+  --border-color: #2A0A2A;
+  --glow-effect: 0 0 15px rgba(255, 0, 255, 0.5);
+  --card-bg: rgba(26, 0, 26, 0.85);
+  --button-gradient: linear-gradient(135deg, #FF00FF, #CC00CC);
+  --glass-bg: rgba(26, 0, 26, 0.6);
+}
+
+/* ==========================================
+   W 双色主题
+   ========================================== */
+:root[data-theme="w"] {
+  --bg-primary: #0A0A0A;
+  --bg-secondary: #1A1A2E;
+  --accent-primary: #00FF00;
+  --accent-secondary: #8000FF;
+  --accent-danger: #FF0040;
+  --text-primary: #E0E0E0;
+  --text-secondary: #8899AA;
+  --border-color: #1E1E3A;
+  --glow-effect: 0 0 15px rgba(0, 255, 0, 0.5);
+  --card-bg: rgba(26, 26, 46, 0.85);
+  --button-gradient: linear-gradient(135deg, #00FF00, #8000FF);
+  --glass-bg: rgba(26, 26, 46, 0.6);
+}
+
+/* ==========================================
+   OOO 欲望主题
+   ========================================== */
+:root[data-theme="ooo"] {
+  --bg-primary: #14100A;
+  --bg-secondary: #1E180E;
+  --accent-primary: #FFD700;
+  --accent-secondary: #FF4500;
+  --accent-danger: #FF0000;
+  --text-primary: #F5E6CC;
+  --text-secondary: #A09070;
+  --border-color: #2E2010;
+  --glow-effect: 0 0 15px rgba(255, 215, 0, 0.5);
+  --card-bg: rgba(30, 24, 14, 0.85);
+  --button-gradient: linear-gradient(135deg, #FFD700, #FFA500);
+  --glass-bg: rgba(30, 24, 14, 0.6);
+}
+
+/* ==========================================
+   Build 实验主题
+   ========================================== */
+:root[data-theme="build"] {
+  --bg-primary: #0A0E1A;
+  --bg-secondary: #141E2E;
+  --accent-primary: #FF0000;
+  --accent-secondary: #0000FF;
+  --accent-danger: #FF0040;
+  --text-primary: #E0E0F0;
+  --text-secondary: #8899BB;
+  --border-color: #1E2E4A;
+  --glow-effect: 0 0 15px rgba(255, 0, 0, 0.5);
+  --card-bg: rgba(20, 30, 46, 0.85);
+  --button-gradient: linear-gradient(135deg, #FF0000, #0000FF);
+  --glass-bg: rgba(20, 30, 46, 0.6);
+}
+
+/* ==========================================
+   Geats 欲望主题
+   ========================================== */
+:root[data-theme="geats"] {
+  --bg-primary: #141414;
+  --bg-secondary: #1E1E1E;
+  --accent-primary: #FFFFFF;
+  --accent-secondary: #FF4500;
+  --accent-danger: #FF0040;
+  --text-primary: #F0F0F0;
+  --text-secondary: #999999;
+  --border-color: #333333;
+  --glow-effect: 0 0 15px rgba(255, 255, 255, 0.3);
+  --card-bg: rgba(30, 30, 30, 0.85);
+  --button-gradient: linear-gradient(135deg, #FFFFFF, #CCCCCC);
+  --glass-bg: rgba(30, 30, 30, 0.6);
+}
+
+/* ==========================================
+   暗黑昭和主题
+   ========================================== */
+:root[data-theme="showa"] {
+  --bg-primary: #0A0000;
+  --bg-secondary: #1A0000;
+  --accent-primary: #CC0000;
+  --accent-secondary: #FFD700;
+  --accent-danger: #FF0000;
+  --text-primary: #D0C0C0;
+  --text-secondary: #886666;
+  --border-color: #2A0000;
+  --glow-effect: 0 0 15px rgba(204, 0, 0, 0.5);
+  --card-bg: rgba(26, 0, 0, 0.85);
+  --button-gradient: linear-gradient(135deg, #CC0000, #880000);
+  --glass-bg: rgba(26, 0, 0, 0.6);
+}
+
+/* ==========================================
+   Global Styles
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Rajdhani', 'Microsoft YaHei', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tech font for titles */
+.font-tech {
+  font-family: 'Orbitron', 'Rajdhani', monospace;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Glass morphism card */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--accent-primary);
+  box-shadow: var(--glow-effect);
+}
+
+/* Neon button */
+.neon-button {
+  background: var(--button-gradient);
+  color: var(--bg-primary);
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-family: 'Orbitron', 'Rajdhani', monospace;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-button:hover {
+  box-shadow: var(--glow-effect);
+  transform: scale(1.03);
+}
+
+.neon-button:active {
+  transform: scale(0.95);
+}
+
+.neon-button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.neon-button:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Circuit board background pattern */
+.circuit-bg {
+  background-image:
+    radial-gradient(circle at 25% 25%, var(--border-color) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, var(--border-color) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Animated glow border */
+@keyframes glowBorder {
+  0%, 100% { border-color: var(--border-color); }
+  50% { border-color: var(--accent-primary); }
+}
+
+.glow-border {
+  animation: glowBorder 2s ease-in-out infinite;
+}
+
+/* Particle base */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); opacity: 0; }
+  25% { opacity: 1; }
+  50% { transform: translateY(-30px) translateX(15px); opacity: 0.5; }
+  75% { opacity: 0; }
+}
+
+/* Henshin button pulse */
+@keyframes henshinPulse {
+  0%, 100% { box-shadow: 0 0 10px var(--accent-primary), 0 0 20px var(--accent-primary); }
+  50% { box-shadow: 0 0 25px var(--accent-primary), 0 0 50px var(--accent-primary), 0 0 75px var(--accent-primary); }
+}
+
+.henshin-pulse {
+  animation: henshinPulse 2s ease-in-out infinite;
+}
+
+/* Stagger fade-in for cards */
+.stagger-item {
+  opacity: 0;
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.stagger-item:nth-child(1) { animation-delay: 0.05s; }
+.stagger-item:nth-child(2) { animation-delay: 0.1s; }
+.stagger-item:nth-child(3) { animation-delay: 0.15s; }
+.stagger-item:nth-child(4) { animation-delay: 0.2s; }
+.stagger-item:nth-child(5) { animation-delay: 0.25s; }
+.stagger-item:nth-child(6) { animation-delay: 0.3s; }
+.stagger-item:nth-child(7) { animation-delay: 0.35s; }
+.stagger-item:nth-child(8) { animation-delay: 0.4s; }
+.stagger-item:nth-child(9) { animation-delay: 0.45s; }
+.stagger-item:nth-child(10) { animation-delay: 0.5s; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
